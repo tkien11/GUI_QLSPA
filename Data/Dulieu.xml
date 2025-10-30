@@ -1,0 +1,170 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Spa>
+
+	<!-- KHÁCH HÀNG 1 -->
+	<KhachHang>
+		<MaKH>KH001</MaKH>
+		<TenKH>Phạm Trung Kiên</TenKH>
+		<SoDT>0905123456</SoDT>
+
+		<!-- Cham soc sac dep -->
+		<DichVu loai="1">
+			<MaDV>DV001</MaDV>
+			<TenDV>Chăm sóc da mặt cao cấp</TenDV>
+			<DonGia>300000</DonGia>
+			<ThoiLuong>60</ThoiLuong>
+			<ChiPhiMyPham>50000</ChiPhiMyPham>
+		</DichVu>
+
+		<!-- Cham soc body -->
+		<DichVu loai="2">
+			<MaDV>DV002</MaDV>
+			<TenDV>Massage body tinh dầu</TenDV>
+			<DonGia>500000</DonGia>
+			<ThoiLuong>90</ThoiLuong>
+			<ChiPhiThietBi>80000</ChiPhiThietBi>
+		</DichVu>
+	</KhachHang>
+
+	<!-- KHÁCH HÀNG 2 -->
+	<KhachHang>
+		<MaKH>KH002</MaKH>
+		<TenKH>Vũ Thanh Bình</TenKH>
+		<SoDT>0912345678</SoDT>
+
+		<!-- Duong sinh tri lieu -->
+		<DichVu loai="3">
+			<MaDV>DV003</MaDV>
+			<TenDV>Liệu trình dưỡng sinh thảo mộc</TenDV>
+			<DonGia>600000</DonGia>
+			<ThoiLuong>100</ThoiLuong>
+			<ChiPhiTinhDau>100000</ChiPhiTinhDau>
+		</DichVu>
+
+		<!-- Cham soc body -->
+		<DichVu loai="2">
+			<MaDV>DV004</MaDV>
+			<TenDV>Tẩy tế bào chết toàn thân</TenDV>
+			<DonGia>400000</DonGia>
+			<ThoiLuong>70</ThoiLuong>
+			<ChiPhiThietBi>60000</ChiPhiThietBi>
+		</DichVu>
+
+	</KhachHang>
+
+	<!-- KHÁCH HÀNG 3 -->
+	<KhachHang>
+		<MaKH>KH003</MaKH>
+		<TenKH>Phạm Trần Ngọc Nhân</TenKH>
+		<SoDT>0933221100</SoDT>
+
+		<!-- Cham soc sac dep -->
+		<DichVu loai="1">
+			<MaDV>DV005</MaDV>
+			<TenDV>Trang điểm dự tiệc</TenDV>
+			<DonGia>250000</DonGia>
+			<ThoiLuong>45</ThoiLuong>
+			<ChiPhiMyPham>30000</ChiPhiMyPham>
+		</DichVu>
+
+		<!-- Duong sinh tri lieu -->
+		<DichVu loai="3">
+			<MaDV>DV006</MaDV>
+			<TenDV>Dưỡng sinh vai cổ gáy</TenDV>
+			<DonGia>350000</DonGia>
+			<ThoiLuong>80</ThoiLuong>
+			<ChiPhiTinhDau>70000</ChiPhiTinhDau>
+		</DichVu>
+	</KhachHang>
+
+	<!-- KHÁCH HÀNG 4 -->
+	<KhachHang>
+		<MaKH>KH004</MaKH>
+		<TenKH>Nguyễn Hữu Toàn</TenKH>
+		<SoDT>0977555444</SoDT>
+
+		<!-- Cham soc body -->
+		<DichVu loai="2">
+			<MaDV>DV007</MaDV>
+			<TenDV>Massage chân</TenDV>
+			<DonGia>200000</DonGia>
+			<ThoiLuong>40</ThoiLuong>
+			<ChiPhiThietBi>20000</ChiPhiThietBi>
+		</DichVu>
+
+		<!-- Cham soc sac dep -->
+		<DichVu loai="1">
+			<MaDV>DV008</MaDV>
+			<TenDV>Điều trị mụn chuyên sâu</TenDV>
+			<DonGia>400000</DonGia>
+			<ThoiLuong>50</ThoiLuong>
+			<ChiPhiMyPham>60000</ChiPhiMyPham>
+		</DichVu>
+	</KhachHang>
+
+	<!-- KHÁCH HÀNG 5 -->
+	<KhachHang>
+		<MaKH>KH005</MaKH>
+		<TenKH>Trần An Tuấn</TenKH>
+		<SoDT>0988111000</SoDT>
+
+		<!-- Duong sinh tri lieu -->
+		<DichVu loai="3">
+			<MaDV>DV009</MaDV>
+			<TenDV>Thư giãn tinh dầu hoa hồng</TenDV>
+			<DonGia>550000</DonGia>
+			<ThoiLuong>90</ThoiLuong>
+			<ChiPhiTinhDau>90000</ChiPhiTinhDau>
+		</DichVu>
+
+		<!-- Cham soc sac dep -->
+		<DichVu loai="1">
+			<MaDV>DV010</MaDV>
+			<TenDV>Dưỡng ẩm chuyên sâu</TenDV>
+			<DonGia>320000</DonGia>
+			<ThoiLuong>40</ThoiLuong>
+			<ChiPhiMyPham>40000</ChiPhiMyPham>
+		</DichVu>
+	</KhachHang>
+
+	<!-- KHÁCH HÀNG 6-->
+	<KhachHang>
+		<MaKH>KH006</MaKH>
+		<TenKH>Văn Ngọc Thái Nguyên</TenKH>
+		<SoDT>0909988776</SoDT>
+
+		<!-- Cham soc sac dep -->
+		<DichVu loai="1">
+			<MaDV>DV011</MaDV>
+			<TenDV>Trị nám chuyên sâu</TenDV>
+			<DonGia>450000</DonGia>
+			<ThoiLuong>60</ThoiLuong>
+			<ChiPhiMyPham>50000</ChiPhiMyPham>
+		</DichVu>
+
+		<!-- Cham soc body -->
+		<DichVu loai="2">
+			<MaDV>DV012</MaDV>
+			<TenDV>Tắm dưỡng toàn thân</TenDV>
+			<DonGia>400000</DonGia>
+			<ThoiLuong>75</ThoiLuong>
+			<ChiPhiThietBi>65000</ChiPhiThietBi>
+		</DichVu>
+
+		<!-- Duong sinh tri lieu -->
+		<DichVu loai="3">
+			<MaDV>DV013</MaDV>
+			<TenDV>Liệu trình tinh dầu sả chanh</TenDV>
+			<DonGia>480000</DonGia>
+			<ThoiLuong>90</ThoiLuong>
+			<ChiPhiTinhDau>80000</ChiPhiTinhDau>
+		</DichVu>
+		<DichVu loai="1">
+			<MaDV>DV014</MaDV>
+			<TenDV>Trị nám chuyên sâu</TenDV>
+			<DonGia>550000</DonGia>
+			<ThoiLuong>80</ThoiLuong>
+			<ChiPhiMyPham>60000</ChiPhiMyPham>
+		</DichVu>
+	</KhachHang>
+</Spa>

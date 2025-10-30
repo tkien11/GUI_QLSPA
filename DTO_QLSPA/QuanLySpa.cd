@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="DTO_QLSPA.CChamSocBody">
+    <Position X="5.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAkAAAAIAA=</HashCode>
+      <FileName>CChamSocBody.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="DTO_QLSPA.CChamSocSacDep">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAAQAAAAEAAAAAAAAAAAAAAAAAAEAAAAAAA=</HashCode>
+      <FileName>CChamSocSacDep.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DTO_QLSPA.CDichVu">
+    <Position X="3" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAEIAAAAAAACABAAAAAYAAAAAAACAAAAAAEAAAABAA=</HashCode>
+      <FileName>CDichVu.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="DTO_QLSPA.CDuongSinhTriLieu">
+    <Position X="7.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAEAgAAAAI=</HashCode>
+      <FileName>CDuongSinhTriLieu.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="DTO_QLSPA.CKhachHang">
+    <Position X="9.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAABAAAAAQAAAAQAAgAEEAAAAAAAAAQAAAAEEA=</HashCode>
+      <FileName>CKhachHang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="DTO_QLSPA.IGiamGiaDichVu">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IGiamGiaDichVu.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
